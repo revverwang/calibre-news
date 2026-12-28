@@ -3,10 +3,26 @@
   <id>urn:uuid:7d6db04e-c8a3-5010-850f-c4f77c66ec9d</id>
   <title>Calibre 每日新闻</title>
   <subtitle>每天自动抓取并转制的新闻电子书</subtitle>
-  <updated>2026-12-27T10:00:41Z</updated>
+  <updated>2026-12-28T10:00:43Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>环球时报 2026-12-28</title>
+    <id>urn:uuid:99cb6606-cc29-5697-8857-f28824f6da48</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 112 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/books/2026-12-28-Huanqiu.epub"/>
+  </entry>
+  <entry>
+    <title>China Daily 2026-12-28</title>
+    <id>urn:uuid:03858219-1051-59da-9d77-75b76684c201</id>
+    <updated>2026-12-28T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 173 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/books/2026-12-28-China-Daily.epub"/>
+  </entry>
   <entry>
     <title>环球时报 2026-12-27</title>
     <id>urn:uuid:9cf0fd10-cfee-5720-ad3e-e6c1a84f9244</id>
@@ -102,21 +118,5 @@
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 142 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/books/2026-12-22-China-Daily.epub"/>
-  </entry>
-  <entry>
-    <title>环球时报 2026-12-21</title>
-    <id>urn:uuid:517fbc9d-4075-51cd-bf7c-7d55e3943b58</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <author><name>Hermes Local Digest</name></author>
-    <content type="text">EPUB · 109 KB</content>
-    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/books/2026-12-21-Huanqiu.epub"/>
-  </entry>
-  <entry>
-    <title>China Daily 2026-12-21</title>
-    <id>urn:uuid:51446998-2aa8-5248-bc22-8a35c65a67bf</id>
-    <updated>2026-12-21T00:00:00Z</updated>
-    <author><name>Hermes Local Digest</name></author>
-    <content type="text">EPUB · 156 KB</content>
-    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/calibre-news@master/docs/books/2026-12-21-China-Daily.epub"/>
   </entry>
 </feed>
